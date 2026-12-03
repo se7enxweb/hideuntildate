@@ -2,7 +2,7 @@
     "name": "mugoweb/hideuntildate",
     "version": "1.0",
     "description": "Simple workflow for scheduling content to be revealed in eZ Publish",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Mugo Web",
@@ -12,6 +12,7 @@
     "license": "GPL-2.0",
     "minimum-stability": "stable",
     "extra": {
+        "exponential": { "status": "deprecated" },
         "ezpublish-legacy-extension-name": "hideuntildate"
     },
     "require": {
