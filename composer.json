@@ -1,7 +1,6 @@
 {
-    "name": "mugoweb/hideuntildate",
-    "version": "1.0",
-    "description": "Simple workflow for scheduling content to be revealed in eZ Publish",
+    "name": "se7enxweb/hideuntildate",
+    "description": "Simple workflow for scheduling content to be revealed in Exponential",
     "type": "exponential-extension",
     "authors": [
         {
@@ -12,10 +11,19 @@
     "license": "GPL-2.0",
     "minimum-stability": "stable",
     "extra": {
-        "exponential": { "status": "deprecated" },
-        "ezpublish-legacy-extension-name": "hideuntildate"
+        "exponential": {
+            "status": "deprecated"
+        },
+        "ezpublish-legacy-extension-name": "hideuntildate",
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
     },
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "*"
+    },
+    "replace": {
+        "mugoweb/hideuntildate": "self.version",
+        "netgen/hideuntildate": "self.version"
     }
 }
